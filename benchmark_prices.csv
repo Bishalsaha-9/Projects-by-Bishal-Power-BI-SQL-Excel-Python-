@@ -1,0 +1,14 @@
+Vendor,Component_Type,Avg_Unit_Cost,Currency
+Dell,Server,1400,USD
+HP,Storage,2600,USD
+Cisco,Networking,750,USD
+Oracle,Database,11500,USD
+Microsoft,Office Suite,100,USD
+AWS,Cloud Compute,1200,USD
+Azure,Cloud Services,1100,USD
+Palo Alto,Firewall,3500,USD
+Fortinet,Security Appliance,2800,USD
+Accenture,Consulting,500,USD
+Wipro,Support Services,200,USD
+Salesforce,CRM License,900,USD
+Adobe,Creative Suite,400,USD

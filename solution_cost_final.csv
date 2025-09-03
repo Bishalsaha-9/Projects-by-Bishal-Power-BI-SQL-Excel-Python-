@@ -1,0 +1,18 @@
+Solution_Component,Vendor,Cost_Type,Unit_Cost,Quantity,Currency,Avg_Unit_Cost,Unit_Cost_INR,Total_Cost_INR
+Server,Dell,HW,1500,10,USD,1400,124500,1245000
+Storage,HP,HW,2500,5,USD,2600,207500,1037500
+Networking Switch,Cisco,HW,800,8,USD,750,66400,531200
+Database License,Oracle,SW,12000,1,USD,11500,996000,996000
+Office Suite,Microsoft,SW,100,100,USD,100,8300,830000
+Support Services,Wipro,Services,200,12,USD,200,16600,199200
+Firewall Appliance,Palo Alto,HW,3000,4,USD,3500,249000,996000
+Cloud Subscription,AWS,Cloud,500,20,USD,1200,41500,830000
+Virtualization SW,VMware,SW,4000,3,USD,,332000,996000
+CRM Software,Salesforce,SW,700,2,USD,900,581000,1162000
+Email Security,Proofpoint,SW,120,200,USD,,9960,1992000
+Backup Services,IBM,Services,1500,2,USD,,124500,249000
+Collaboration Tool,Zoom,SW,15,300,USD,,1245,373500
+Endpoint Protection,Symantec,SW,60,500,USD,,4980,2490000
+Cloud Hosting,Azure,Cloud,600,15,USD,1100,49800,747000
+ERP License,SAP,SW,20000,1,USD,,1660000,1660000
+Data Analytics Tool,Tableau,SW,800,25,USD,,66400,1660000
